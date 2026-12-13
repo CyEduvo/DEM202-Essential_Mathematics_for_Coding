@@ -1,51 +1,100 @@
-# DEM202 Essential Mathematics for Coding
+# 🧮 DEM202 Essential Mathematics for Coding
 
-Course materials for the DEM202 intake running **14–24 December 2026**.
+![Days](https://img.shields.io/badge/teaching%20days-8-E11A28)
+![Questions](https://img.shields.io/badge/practice%20questions-534-2B2D33)
+![Slides](https://img.shields.io/badge/slides-166-B4693A)
+![Format](https://img.shields.io/badge/format-.docx%20%7C%20.pptx-6B6F78)
 
-The exercises are written for a diploma batch that needs extra support. They use English only and simple wording, and each section starts with a short "Remember" tip.
+The maths you need before you start coding, explained in simple English, with lots of practice.
 
-## What is in this repository
+## 🗺️ Course map
 
-| Folder | Contents |
-|---|---|
-| `Slides/` | `DEM202_Essential_Mathematics_for_Coding.pptx`: the course slides (166 slides) |
-| `Exercises/` | One exercise sheet and one answer key (Word, .docx) for each day of teaching |
+```mermaid
+flowchart LR
+    D1["🔢 Day 1<br/>BODMAS<br/>Fractions"]
+    D2["💯 Day 2<br/>Percentages<br/>Rounding<br/>Ratio"]
+    D3["⚖️ Day 3<br/>Linear<br/>equations"]
+    D4["📈 Day 4<br/>Graphs<br/>Inequalities"]
+    D5["🪜 Day 5<br/>Arithmetic<br/>progressions"]
+    D6["📊 Day 6<br/>Mean, median<br/>and mode"]
+    D7["🧠 Day 7<br/>Venn diagrams<br/>Truth tables<br/>Probability"]
+    D8["📝 Day 8<br/>Practice day"]
+    EX(["🎓 Final exam"])
 
-Each day has two files:
+    D1 --> D2 --> D3 --> D4 --> D5 --> D6 --> D7 --> D8 --> EX
 
-- `DayN_Exercises_DEM202_Dec2026.docx`: the student worksheet, with working space, figures and "Remember" tips.
-- `DayN_Answers_DEM202_Dec2026.docx`: the answer key for the same questions, in the same order, with short working where it helps.
+    classDef number fill:#FDECEE,stroke:#E11A28,color:#2B2D33
+    classDef algebra fill:#F8EDE4,stroke:#B4693A,color:#2B2D33
+    classDef data fill:#EEF0F3,stroke:#6B6F78,color:#2B2D33
+    classDef finish fill:#E11A28,stroke:#E11A28,color:#FFFFFF
+    class D1,D2 number
+    class D3,D4,D5 algebra
+    class D6,D7 data
+    class D8,EX finish
+```
 
-## Course plan
+## 📚 Topics
 
-| Day | Date | Topics | Exercise file | Questions |
-|---|---|---|---|---|
-| 1 | Mon 14 Dec | BODMAS and fractions | Day 1 | 70 |
-| 2 | Tue 15 Dec | Percentages, rounding to decimal places, estimation, ratio and direct proportion | Day 2 | 84 |
-| 3 | Wed 16 Dec | Linear equations: one-step, two-step, brackets, unknown on both sides | Day 3 | 52 |
-| 4 | Thu 17 Dec | Straight-line graphs (coordinates, gradient, y = mx + c), then inequalities | Day 4 | 90 |
-| 5 | Fri 18 Dec | Arithmetic progressions | Day 5 | 47 |
-| 6 | Mon 21 Dec | Mean, median and mode (plain data and bar charts) | Day 6 | 41 |
-| 7 | Tue 22 Dec | Two-set Venn diagrams, truth tables (NOT, AND, OR, IF…THEN), single-event probability | Day 7 | 99 |
-| 8 | Wed 23 Dec | Practice day: mixed revision of all topics in three sets | Day 8 | 45 |
-| — | Thu 24 Dec | Final exam (not in this repository) | — | — |
+### 🔢 Day 1: Numbers and order of operations
+- BODMAS: brackets, powers, ×, ÷, +, − in the right order
+- Fractions: simplifying, equivalent fractions, fractions and decimals
 
-Total: 534 questions. Every answer in the answer keys has been checked by computer.
+### 💯 Day 2: Percentages, rounding and ratio
+- Percentages: of an amount, discount and tax, increase and decrease
+- Rounding to decimal places and estimation
+- Ratio and direct proportion: sharing, the unitary method
 
-## Not covered in this intake
+### ⚖️ Day 3: Linear equations
+- One-step and two-step equations
+- Equations with brackets
+- The unknown on both sides
 
-These topics were cut from the course, so they are not in the slides or the exercises:
+### 📈 Day 4: Straight-line graphs and inequalities
+- Coordinates and tables of values
+- Gradient and y = mx + c
+- Inequalities on a number line, and solving them
 
-- significant figures and standard form
-- simultaneous equations
-- geometric progressions
-- relations and functions
-- measures of spread
-- combined and conditional probability
-- logic laws
-- three-set Venn diagrams
-- rounding to the nearest 10 or 100 as a separate skill (it is used only within estimation)
+### 🪜 Day 5: Arithmetic progressions
+- Common difference and the nth term
+- Increasing and decreasing sequences
+- The sum of an AP
+
+### 📊 Day 6: Averages
+- Mean, median and mode
+- The mode from a bar chart
+- Choosing the best average
+
+### 🧠 Day 7: Logic and chance
+- Two-set Venn diagrams
+- Truth tables: NOT, AND, OR, IF…THEN
+- Single-event probability
+
+### 📝 Day 8: Practice day
+- **Set A:** Number (Days 1–2)
+- **Set B:** Algebra and graphs (Days 3–5)
+- **Set C:** Data, logic and probability (Days 6–7)
+
+## 📁 What is in this repository
+
+```
+📦 DEM202-Essential_Mathematics_for_Coding
+ ┣ 📂 Slides
+ ┃ ┗ 📊 DEM202_Essential_Mathematics_for_Coding.pptx   ← course slides
+ ┗ 📂 Exercises
+   ┣ 📝 Day1_Exercises_DEM202_Dec2026.docx           ← student worksheet
+   ┣ ✅ Day1_Answers_DEM202_Dec2026.docx             ← answer key
+   ┣ …
+   ┣ 📝 Day8_Exercises_DEM202_Dec2026.docx
+   ┗ ✅ Day8_Answers_DEM202_Dec2026.docx
+```
+
+| | Exercises | Answers |
+|---|---|---|
+| **For** | Students | Lecturers |
+| **Has** | Questions, working space, figures and 💡 "Remember" tips | Every answer, with short working where it helps |
+
+✔️ Every answer has been checked by computer.
 
 ---
 
-Classification: Internal | © Eduvo Sdn Bhd
+<sub>Classification: Internal | © Eduvo Sdn Bhd</sub>
