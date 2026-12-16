@@ -1,7 +1,7 @@
 # 🧮 DEM202 Essential Mathematics for Coding
 
 ![Days](https://img.shields.io/badge/teaching%20days-8-E11A28)
-![Questions](https://img.shields.io/badge/practice%20questions-534-2B2D33)
+![Questions](https://img.shields.io/badge/practice%20questions-586-2B2D33)
 ![Slides](https://img.shields.io/badge/slides-166-B4693A)
 ![Format](https://img.shields.io/badge/format-.docx%20%7C%20.pptx-6B6F78)
 
@@ -48,6 +48,7 @@ flowchart LR
 - One-step and two-step equations
 - Equations with brackets
 - The unknown on both sides
+- ➕ Extra practice set with 52 more questions
 
 ### 📈 Day 4: Straight-line graphs and inequalities
 - Coordinates and tables of values
@@ -83,6 +84,9 @@ flowchart LR
  ┗ 📂 Exercises
    ┣ 📝 Day1_Exercises_DEM202_Dec2026.docx           ← student worksheet
    ┣ ✅ Day1_Answers_DEM202_Dec2026.docx             ← answer key
+   ┣ …
+   ┣ 📝 Day3_Exercises_Extra_DEM202_Dec2026.docx     ← extra practice
+   ┣ ✅ Day3_Answers_Extra_DEM202_Dec2026.docx       ← extra answer key
    ┣ …
    ┣ 📝 Day8_Exercises_DEM202_Dec2026.docx
    ┗ ✅ Day8_Answers_DEM202_Dec2026.docx
