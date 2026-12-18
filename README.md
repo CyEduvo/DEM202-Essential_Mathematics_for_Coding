@@ -1,7 +1,7 @@
 # 🧮 DEM202 Essential Mathematics for Coding
 
 ![Days](https://img.shields.io/badge/teaching%20days-8-E11A28)
-![Questions](https://img.shields.io/badge/practice%20questions-586-2B2D33)
+![Questions](https://img.shields.io/badge/practice%20questions-643-2B2D33)
 ![Slides](https://img.shields.io/badge/slides-166-B4693A)
 ![Format](https://img.shields.io/badge/format-.docx%20%7C%20.pptx-6B6F78)
 
@@ -75,6 +75,11 @@ flowchart LR
 - **Set B:** Algebra and graphs (Days 3–5)
 - **Set C:** Data, logic and probability (Days 6–7)
 
+### 🧪 Refresher test: Days 1–5
+- 57 exam-style questions across five sections, one for each of Days 1–5
+- No hints or method headings, like a real exam
+- Separate answer key for lecturers
+
 ## 📁 What is in this repository
 
 ```
@@ -89,7 +94,9 @@ flowchart LR
    ┣ ✅ Day3_Answers_Extra_DEM202_Dec2026.docx       ← extra answer key
    ┣ …
    ┣ 📝 Day8_Exercises_DEM202_Dec2026.docx
-   ┗ ✅ Day8_Answers_DEM202_Dec2026.docx
+   ┣ ✅ Day8_Answers_DEM202_Dec2026.docx
+   ┣ 🧪 Refresher_Days1-5_Exercises_DEM202_Dec2026.docx  ← exam-style refresher
+   ┗ ✅ Refresher_Days1-5_Answers_DEM202_Dec2026.docx    ← refresher answer key
 ```
 
 | | Exercises | Answers |
